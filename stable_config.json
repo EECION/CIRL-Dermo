@@ -1,0 +1,51 @@
+{
+  "config": {
+    "data_path": "",
+    "quick_test": true,
+    "backbone": "ResNet50-64",
+    "test_class": "Dots",
+    "batch_size": 16,
+    "lr": 1e-5,
+    "weight_decay": 1e-4,
+    "epochs": 2,
+    "gamma": 256,
+    "tau": 0.4,
+    "optimizer": "AdamW",
+    "scheduler": "Cosine",
+    "grad_clip": 0.5,
+    "patience": 10,
+    "auto_save": true,
+    "save_interval": 1,
+    "checkpoint_path": "",
+    "checkpoint_file": "",
+    "use_pretrained": false,
+    "weights_path": "",
+    "lambda_in": 0.1,
+    "lambda_cross": 0.1,
+    "lambda_hybrid": 0.1,
+    "lambda_single": 0.1,
+    "lambda_causal": 0.1
+  },
+  "vascular_patterns": {
+    "classes": [
+      "Dots",
+      "Clods", 
+      "Straight",
+      "Looped",
+      "Curved",
+      "Serpentine",
+      "Arborizing",
+      "Coiled"
+    ],
+    "descriptions": {
+      "Dots": "Minute pinpoint vessels",
+      "Clods": "Red, red-blue, maroon or dark red to black, round or oval areas",
+      "Straight": "Predominantly short linear vessels", 
+      "Looped": "Two parallel linear vessels forming a semicircular or hairpin-like structure",
+      "Curved": "Curved short linear vessels",
+      "Serpentine": "Slightly curved linear vessels, irregular when differing in size/shape",
+      "Arborizing": "Large-diameter vessels irregularly branching into fine terminal capillaries",
+      "Coiled": "Glomerular-like tightly coiled vessels"
+    }
+  }
+}

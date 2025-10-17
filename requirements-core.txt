@@ -1,0 +1,47 @@
+# CIRL GUI Trainer 核心依赖包 (精简版)
+# 用于快速安装和基本功能运行
+#
+# 快速安装命令: pip install -r requirements-core.txt
+
+# ==================== 必需的核心依赖 ====================
+# 深度学习框架
+torch>=2.0.0
+torchvision>=0.15.0
+
+# 科学计算
+numpy>=1.21.0
+
+# GUI框架
+PyQt5>=5.15.0
+
+# 数据可视化
+matplotlib>=3.5.0
+seaborn>=0.11.0
+
+# 图像处理
+Pillow>=8.3.0
+opencv-python>=4.5.0
+
+# 机器学习
+scikit-learn>=1.0.0
+
+# 配置文件
+PyYAML>=5.4.0
+
+# 系统监控
+psutil>=5.8.0
+
+# 进度条
+tqdm>=4.62.0
+
+# ==================== 基本功能验证 ====================
+# 安装完成后，可以运行以下命令验证:
+#
+# 1. 验证PyTorch:
+#    python -c "import torch; print(f'PyTorch: {torch.__version__}, CUDA可用: {torch.cuda.is_available()}')"
+#
+# 2. 验证其他依赖:
+#    python -c "import PyQt5, numpy, matplotlib, cv2; print('所有核心依赖安装成功')"
+#
+# 3. 启动应用:
+#    python main.py
