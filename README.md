@@ -277,13 +277,10 @@ For commercial use or other permissions, please contact: dongyan@ljjtyy.com
 
 ## 📞 Contact
 
-- **Yan Dong** - Chief Physician, Henan Provincial Sixth Construction Group Staff Hospital
+- **Yan Dong** - Henan Provincial Sixth Construction Group Staff Hospital
   - 📧 Email: dongyan@ljjtyy.com
 
 <div align="center">
-
-**🔗 Links**
-[Paper](https://arxiv.org/abs/xxxx) • [Demo](https://demo-link) • [Dataset](https://dataset-link) • [Documentation](https://docs-link)
 
 **Made with ❤️ for advancing dermoscopic diagnosis through AI**
 
